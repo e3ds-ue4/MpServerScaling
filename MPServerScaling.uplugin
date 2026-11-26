@@ -1,18 +1,17 @@
-
 {
 	"FileVersion": 3,
 	"Version": 1,
 	"VersionName": "1.0",
 	"FriendlyName": "Multiplayer Server Scaling System",
-	"Description": "https://www.eagle3dstreaming.com/",
+	"Description": "Add multiplayer to your pixel streaming apps and games easily without the hassle of complex setups.",
 	"Category": "Other",
 	"CreatedBy": "Eagle 3D Streaming",
 	"CreatedByURL": "https://www.Eagle3dStreaming.com",
-	"Developer" : "Eagle 3D Streaming",
+	"Developer": "Eagle 3D Streaming",
+	"FabURL": "com.epicgames.launcher://ue/Fab/product/cf81a4cc-7cfb-42a8-a744-eb477f1d0ffd",
 	"DocsURL": "",
 	"MarketplaceURL": "",
 	"SupportURL": "",
-	"EngineVersion": "",
 	"CanContainContent": true,
 	"IsBetaVersion": false,
 	"IsExperimentalVersion": false,
@@ -33,5 +32,4 @@
 			"Enabled": true
 		}
 	]
-	
 }
